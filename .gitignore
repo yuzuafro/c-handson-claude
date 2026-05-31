@@ -1,0 +1,61 @@
+# ------------------------------
+# Python local environment/files
+# ------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# ------------------------------
+# Generic logs/temp files
+# ------------------------------
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+
+# ------------------------------
+# OS / Editor files
+# ------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------------
+# C/C++ build artifacts
+# ------------------------------
+*.o
+*.obj
+*.out
+*.exe
+*.elf
+*.map
+*.d
+*.a
+*.so
+*.dll
+
+# Hands-on app binaries
+projects/**/app
+projects/**/build/
+
+# Coverage / profiling artifacts
+*.gcno
+*.gcda
+*.gcov
+gmon.out
+
+# Extracted page images
+pages/**/*.png
+
+# Extracted text outputs
+extracted.txt
+pdf_text.txt
+
+# Large source document
+embededd-software-guide.pdf

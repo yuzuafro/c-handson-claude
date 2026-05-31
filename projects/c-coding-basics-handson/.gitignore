@@ -1,0 +1,34 @@
+# ビルド生成物
+app
+*.o
+*.obj
+*.out
+*.exe
+*.elf
+*.map
+*.d
+*.a
+*.so
+*.dll
+build/
+exercises/**/app
+solutions/**/app
+
+# カバレッジ/プロファイル生成物
+*.gcno
+*.gcda
+*.gcov
+gmon.out
+
+# 一時ファイル/ログ
+*.log
+*.tmp
+*.bak
+
+# エディタ/OS 固有ファイル
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

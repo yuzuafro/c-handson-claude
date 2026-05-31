@@ -1,0 +1,26 @@
+# GitLab CI: 全演習を自動採点します。
+stages:
+  - test
+
+variables:
+  DEBIAN_FRONTEND: "noninteractive"
+
+.base:
+  image: debian:bookworm-slim
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends build-essential cppcheck
+
+check-my-work:
+  extends: .base
+  stage: test
+  script:
+    - ./run_all.sh
+
+check-solutions:
+  extends: .base
+  stage: test
+  script:
+    - ./run_all.sh --solutions
+  rules:
+    - when: manual
